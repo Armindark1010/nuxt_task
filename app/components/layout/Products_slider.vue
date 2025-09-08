@@ -18,32 +18,31 @@
           </button>
         </div>
 
-        <div class="space-y-6">
-          <text_input v-model="productName" lable_text="Name of the product" :disabled="isView"/>
-          <tag_input v-model="Ingredients" :disabled="isView"/>
-          <div class="flex gap-3 items-center text-xl">
-            <click_btn v-model="suitable" :disabled="isView"/>
-<i class="fa-solid fa-leaf fa-flip-horizontal text-green-600"></i>
-<div>
-Suitable for vegans
-</div>
-          </div>
-          <div class="flex gap-4">
-            <number_input v-model="Weight" lable_text="Weight in grams" :disabled="isView"/>
-            <number_input v-model="Calories" lable_text="Calories" :disabled="isView"/>
-          </div>
-          <price_input v-model="price" lable_text="Price of the product" :disabled="isView"/>
-          <file_input v-model="selectedPhoto" :disabled="isView"/>
+<div class="space-y-6" @keydown.enter.prevent="handleSave">
+  <text_input v-model="productName" lable_text="Name of the product" :disabled="isView"/>
+  <tag_input v-model="Ingredients" :disabled="isView"/>
+  <div class="flex gap-3 items-center text-xl">
+    <click_btn v-model="suitable" :disabled="isView"/>
+    <i class="fa-solid fa-leaf fa-flip-horizontal text-green-600"></i>
+    <div>Suitable for vegans</div>
+  </div>
+  <div class="flex gap-4">
+    <number_input v-model="Weight" lable_text="Weight in grams" :disabled="isView"/>
+    <number_input v-model="Calories" lable_text="Calories" :disabled="isView"/>
+  </div>
+  <price_input v-model="price" lable_text="Price of the product" :disabled="isView"/>
+  <file_input v-model="selectedPhoto" :disabled="isView"/>
 
-          <!-- دکمه ذخیره فقط وقتی add یا edit باشه -->
-          <div
-            v-if="type !== 'view'"
-            class="bg-gray-900 rounded-lg w-full py-3 px-4 flex justify-center mt-6 gap-3 text-white cursor-pointer items-center md:text-xl"
-            @click="handleSave"
-          >
-           <i class="fa-solid fa-burger"></i> Save Product
-          </div>
-        </div>
+  <!-- دکمه ذخیره فقط وقتی add یا edit باشه -->
+  <div
+    v-if="type !== 'view'"
+    class="bg-gray-900 rounded-lg w-full py-3 px-4 flex justify-center mt-6 gap-3 text-white cursor-pointer items-center md:text-xl"
+    @click="handleSave"
+  >
+    <i class="fa-solid fa-burger"></i> Save Product
+  </div>
+</div>
+
       </div>
     </div>
 
@@ -52,7 +51,7 @@ Suitable for vegans
       @click="toggleSettings"
       class="fixed inset-0 bg-black/10 bg-opacity-50 z-40 transition-opacity duration-300"
     >
-  <!-- {{ selectedPhoto }} -->
+  {{ selectedPhoto }}
     </div>
   </div>
 </template>
@@ -69,7 +68,6 @@ const props = defineProps({
 
 const emit = defineEmits(['update:showSettings', 'saved'])
 
-// فرم ها
 const productName = ref('')
 const price = ref('')
 const Calories = ref('')
@@ -131,11 +129,9 @@ const handleSave = () => {
     if (index !== -1) {
       products[index] = { ...productData, id: props.card.id }
     }
-    alert('Product updated locally!')
   } else if (props.type === 'add') {
     const newId = Date.now()
     products.push({ ...productData, id: newId })
-    alert('Product added locally!')
   }
 
   localStorage.setItem('products', JSON.stringify(products))

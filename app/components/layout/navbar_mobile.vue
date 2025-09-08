@@ -13,6 +13,11 @@
         class="fixed inset-x-0 bottom-0 z-40 bg-white rounded-t-3xl shadow-2xl overflow-hidden"
         style="height: 85vh; max-height: 85vh;"
       >
+          <button @click="toggleMenu" class="text-gray-500 hover:text-gray-700 absolute top-5 right-5 cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
         <div class="w-full h-full flex flex-col justify-between">
           <!-- هدر منو -->
           <div class="h-1/6 flex justify-center items-start pt-6">

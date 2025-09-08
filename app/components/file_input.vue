@@ -2,7 +2,7 @@
   <div class="flex gap-2 items-center">
     <div class="w-5/12">
       <label class="text-black">Upload photo</label>
-      <p class="text-gray-500 text-[12px] mt-1 opacity-60">JPG, max. 2MB</p>
+      <p class="text-gray-500 text-[12px] mt-1 opacity-60">JPG/PNG, max. 2MB</p>
     </div>
 
     <div class="w-7/12">
@@ -11,7 +11,7 @@
           type="file"
           ref="fileInput"
           class="hidden"
-          accept=".jpg,.jpeg"
+          accept=".jpg,.jpeg,.png"
           @change="handleFileChange"
           :disabled="disabled"
         />
@@ -40,7 +40,7 @@
 import { ref } from 'vue'
 
 const props = defineProps({
-  modelValue: File,
+  modelValue: String,   // چون فقط اسم فایل رو می‌فرستیم
   disabled: { type: Boolean, default: false }
 })
 
@@ -48,8 +48,8 @@ const emit = defineEmits(['update:modelValue'])
 
 const fileInput = ref(null)
 const errorMessage = ref('')
-const previewUrl = ref('')
 const triggerFileInput = () => {
+  alert("لطفا اگر به صورت محلی از تسک استفاده میکنید عکس را داخل 'public' و استفاده کنید در غیر این صورت عکس نمایش پیدا نمیکند")
   if(props.disabled) return
   fileInput.value.click()
 }
@@ -58,6 +58,6 @@ const handleFileChange = (event) => {
   const file = event.target.files[0]
   if (!file) return
 
-  emit('update:modelValue', file)  // فقط فایل رو می‌فرستیم
+  emit('update:modelValue', file.name)  // فقط اسم فایل به والد ارسال می‌شود
 }
 </script>
