@@ -16,13 +16,13 @@
       </div>
 
 
-      <div class="flex h-1/6 w-full px-2 items-center">
-        <div class="w-1/2 text-left font-bold text-gray-800 text-2xl">${{ product.price_usd }}</div>
+      <div class="flex h-1/6 w-full px-1 md:px-2 items-center">
+        <div class="w-1/2 text-left font-bold text-gray-800 text-xl md:text-2xl">${{ product.price_usd }}</div>
         <div class="w-1/2 flex gap-1">
-          <button @click="$emit('view-product', product);console.log(product)" class="text-black cursor-pointer  w-1/2 hover:text-gray-800 text-xl md:text-3xl rounded-sm border-2 border-gray-400/50"><i class="fa-solid fa-eye"></i></button>
-          <button @click="$emit('settings-product', product);console.log(product)" class="text-black  cursor-pointer w-1/2 hover:text-gray-800 text-xl md:text-3xl rounded-sm border-2 border-gray-400/50"><i class="fa-solid fa-gear"></i></button>
+          <button @click="$emit('view-product', product);console.log(product)" class="text-black cursor-pointer  w-1/2 hover:text-gray-800 text-xl md:text-2xl p-2 rounded-sm border-2 border-gray-400/50"><i class="fa-solid fa-eye"></i></button>
+          <button @click="$emit('settings-product', product);console.log(product)" class="text-black  cursor-pointer w-1/2 hover:text-gray-800 text-xl md:text-2xl p-2 rounded-sm border-2 border-gray-400/50"><i class="fa-solid fa-gear"></i></button>
         </div>
-        <div class="absolute top-4 right-4 text-green-400 text-xl px-2 py-1 rounded-full"
+        <div class="absolute top-2 right-2 md:top-4 md:right-4 text-green-400 text-xl px-2 py-1 rounded-full"
         :class="product.suitable_for_vegans ? 'block' : 'hidden'">
         <i class="fa-solid fa-leaf fa-flip-horizontal"></i>
         </div>
