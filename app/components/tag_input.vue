@@ -1,12 +1,9 @@
 <template>
   <div class="w-full mx-auto mt-4">
-    <label class="block font-medium text-gray-700 mb-2 text-xl"
-      >Ingredients</label
-    >
+    <label class="block font-medium text-gray-700 mb-2 text-xl">Ingredients</label>
     <div
-      class="flex flex-wrap items-center border border-gray-300 rounded-md p-2 space-x-2 "
-        :class="{ 'cursor-not-allowed': disabled }"
-
+      class="flex flex-wrap items-center border border-gray-300 rounded-md p-2 space-x-2"
+      :class="{ 'cursor-not-allowed': disabled }"
     >
       <div class="flex flex-wrap items-center gap-2 w-full">
         <div
@@ -28,7 +25,7 @@
 
       <input
         v-model="inputValue"
-        @keyup.enter.prevent="addTag"
+        @keydown.enter.prevent="addTag"
         inputmode="text"
         enterkeyhint="done"
         type="text"
@@ -38,10 +35,6 @@
         :class="{ 'cursor-not-allowed': disabled }"
       />
     </div>
-
-    <p v-if="tags.length >= 5" class="mt-2 text-sm text-red-500">
-      You can only add up to 5 tags.
-    </p>
   </div>
 </template>
 
@@ -69,11 +62,6 @@ const addTag = () => {
   if (props.disabled) return;
   const newTag = inputValue.value.trim();
   if (!newTag) return;
-
-  if (tags.value.length >= 5) {
-    inputValue.value = "";
-    return;
-  }
 
   if (!tags.value.includes(newTag)) {
     tags.value.push(newTag);

@@ -25,7 +25,7 @@
           </button>
         </div>
 
-        <div class="space-y-6" @keydown.enter.prevent="handleSave">
+        <div class="space-y-6">
           <text_input
             v-model="productName"
             lable_text="Name of the product"
