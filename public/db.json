@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Burger",
+    "category": "Main courses",
+    "ingredients": ["Burger bun","Ground beef","Lettuce","Tomato","Pickles","Mayonnaise","Ketchup"],
+    "weight_g": 250,
+    "calories_kcal": 600,
+    "suitable_for_vegans": false,
+    "price_usd": 3.00,
+    "image": "Capture.PNG"
+  },
+  {
+    "id": 2,
+    "name": "Margherita Pizza",
+    "category": "Main courses",
+    "ingredients": ["Pizza dough","Tomato sauce","Mozzarella cheese","Fresh basil"],
+    "weight_g": 400,
+    "calories_kcal": 800,
+    "suitable_for_vegans": false,
+    "price_usd": 4.00,
+    "image": "Capture0.PNG"
+  },
+  {
+    "id": 3,
+    "name": "Falafel Sandwich",
+    "category": "Main courses",
+    "ingredients": ["Pita bread","Falafel","Lettuce","Tomato","Pickles","Tahini sauce"],
+    "weight_g": 200,
+    "calories_kcal": 450,
+    "suitable_for_vegans": true,
+    "price_usd": 2.00,
+    "image": "Capture3.PNG"
+  },
+  {
+    "id": 4,
+    "name": "French Fries",
+    "category": "Main courses",
+    "ingredients": ["Potatoes","Vegetable oil","Salt"],
+    "weight_g": 150,
+    "calories_kcal": 300,
+    "suitable_for_vegans": true,
+    "price_usd": 1.60,
+    "image": "Capture2.PNG"
+  },
+  {
+    "id": 5,
+    "name": "Double Cheeseburger",
+    "category": "Main courses",
+    "ingredients": ["Burger bun","Ground beef","Cheddar cheese","Lettuce","Tomato","Special sauce"],
+    "weight_g": 300,
+    "calories_kcal": 750,
+    "suitable_for_vegans": false,
+    "price_usd": 3.60,
+    "image": "Capture4.PNG"
+  },
+  {
+    "id": 6,
+    "name": "Onion Rings",
+    "category": "Side dishes",
+    "ingredients": ["Onion", "Flour", "Oil", "Salt"],
+    "weight_g": 120,
+    "calories_kcal": 350,
+    "suitable_for_vegans": true,
+    "price_usd": 3.50,
+    "image": "https://example.com/images/onion_rings.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Mozzarella Sticks",
+    "category": "Side dishes",
+    "ingredients": ["Mozzarella cheese", "Breadcrumbs", "Oil"],
+    "weight_g": 150,
+    "calories_kcal": 400,
+    "suitable_for_vegans": false,
+    "price_usd": 4.00,
+    "image": "https://example.com/images/mozzarella_sticks.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Garlic Bread",
+    "category": "Side dishes",
+    "ingredients": ["Bread", "Garlic", "Butter", "Parsley"],
+    "weight_g": 100,
+    "calories_kcal": 250,
+    "suitable_for_vegans": false,
+    "price_usd": 2.50,
+    "image": "https://example.com/images/garlic_bread.jpg"
+  },
+  {
+    "id": 9,
+    "name": "French Fries Large",
+    "category": "Side dishes",
+    "ingredients": ["Potatoes", "Oil", "Salt"],
+    "weight_g": 200,
+    "calories_kcal": 400,
+    "suitable_for_vegans": true,
+    "price_usd": 3.00,
+    "image": "https://example.com/images/french_fries_large.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Coleslaw",
+    "category": "Side dishes",
+    "ingredients": ["Cabbage", "Carrot", "Mayonnaise", "Vinegar"],
+    "weight_g": 150,
+    "calories_kcal": 200,
+    "suitable_for_vegans": false,
+    "price_usd": 3.00,
+    "image": "https://example.com/images/coleslaw.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Coca Cola",
+    "category": "Drinks",
+    "ingredients": ["Carbonated Water", "Sugar", "Caffeine"],
+    "weight_g": 330,
+    "calories_kcal": 140,
+    "suitable_for_vegans": true,
+    "price_usd": 1.50,
+    "image": "https://example.com/images/coca_cola.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Orange Juice",
+    "category": "Drinks",
+    "ingredients": ["Orange"],
+    "weight_g": 250,
+    "calories_kcal": 120,
+    "suitable_for_vegans": true,
+    "price_usd": 2.00,
+    "image": "https://example.com/images/orange_juice.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Lemonade",
+    "category": "Drinks",
+    "ingredients": ["Lemon", "Water", "Sugar"],
+    "weight_g": 300,
+    "calories_kcal": 110,
+    "suitable_for_vegans": true,
+    "price_usd": 1.80,
+    "image": "https://example.com/images/lemonade.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Iced Tea",
+    "category": "Drinks",
+    "ingredients": ["Tea", "Sugar", "Lemon"],
+    "weight_g": 300,
+    "calories_kcal": 90,
+    "suitable_for_vegans": true,
+    "price_usd": 2.20,
+    "image": "https://example.com/images/iced_tea.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Coffee",
+    "category": "Drinks",
+    "ingredients": ["Coffee", "Water"],
+    "weight_g": 200,
+    "calories_kcal": 5,
+    "suitable_for_vegans": true,
+    "price_usd": 2.50,
+    "image": "https://example.com/images/coffee.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Chocolate Cake",
+    "category": "Other",
+    "ingredients": ["Flour", "Cocoa", "Sugar", "Eggs", "Butter"],
+    "weight_g": 150,
+    "calories_kcal": 450,
+    "suitable_for_vegans": false,
+    "price_usd": 5.00,
+    "image": "https://example.com/images/chocolate_cake.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Ice Cream",
+    "category": "Other",
+    "ingredients": ["Milk", "Sugar", "Vanilla"],
+    "weight_g": 120,
+    "calories_kcal": 200,
+    "suitable_for_vegans": false,
+    "price_usd": 3.50,
+    "image": "https://example.com/images/ice_cream.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Fruit Salad",
+    "category": "Other",
+    "ingredients": ["Apple", "Banana", "Orange", "Grapes"],
+    "weight_g": 200,
+    "calories_kcal": 150,
+    "suitable_for_vegans": true,
+    "price_usd": 4.00,
+    "image": "https://example.com/images/fruit_salad.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Cheese Plate",
+    "category": "Other",
+    "ingredients": ["Cheese", "Crackers", "Fruits"],
+    "weight_g": 180,
+    "calories_kcal": 300,
+    "suitable_for_vegans": false,
+    "price_usd": 6.00,
+    "image": "https://example.com/images/cheese_plate.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Veggie Wrap",
+    "category": "Other",
+    "ingredients": ["Tortilla", "Lettuce", "Tomato", "Cucumber", "Hummus"],
+    "weight_g": 220,
+    "calories_kcal": 350,
+    "suitable_for_vegans": true,
+    "price_usd": 4.50,
+    "image": "https://example.com/images/veggie_wrap.jpg"
+  }
+]
