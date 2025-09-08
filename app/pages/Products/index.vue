@@ -8,7 +8,7 @@
       <LayoutProductsTabProducts @select-category="handleCategorySelect" />
     </div>
 
-<div class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 mt-4 pt-4 max-h-[75vh] overflow-y-auto px-3 mx-3 md:px-6 md:mx-6">
+<div class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-8 mt-4 pt-4 max-h-[75vh] overflow-y-auto px-3 mx-3 md:px-6 md:mx-6">
   <Card
     v-for="product in filteredProducts"
     :key="product.id"
