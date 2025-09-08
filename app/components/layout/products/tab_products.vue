@@ -1,21 +1,3 @@
-<script setup>
-import { ref } from 'vue'
-const emit = defineEmits(['select-category'])
-const categories = [
-  { name: 'Main courses', icon: 'fa-solid fa-burger' },
-  { name: 'Side dishes', icon: 'fa-solid fa-bowl-food' },
-  { name: 'Drinks', icon: 'fa-solid fa-mug-saucer' },
-  { name: 'Other', icon: 'fa-solid fa-basket-shopping' },
-]
-const activeCategory = ref('Main courses') // پیشفرض
-const showMobileMenu = ref(false)
-const selectCategory = (cat) => {
-  activeCategory.value = cat.name
-  emit('select-category', cat.name)
-  showMobileMenu.value = false // بستن منوی موبایل پس از انتخاب
-}
-</script>
-
 <template>
   <div class="rounded-2xl bg-white shadow-sm">
     <div class="hidden lg:flex justify-between px-12 items-center">
@@ -41,15 +23,14 @@ const selectCategory = (cat) => {
       <div class="flex justify-between items-center px-4 py-3 ">
         <h3 class="text-lg font-semibold">
           {{ activeCategory }}</h3>
-        <button 
+        <button
           @click="showMobileMenu = !showMobileMenu"
           class="p-2 rounded-lg hover:bg-gray-100 transition-colors"
         >
           <i class="fa-solid fa-bars text-xl"></i>
         </button>
       </div>
-      
-      <!-- منوی کشویی برای موبایل -->
+
       <div v-show="showMobileMenu" class="absolute right-4 left-4 mt-1 bg-white rounded-xl shadow-lg z-10 border border-gray-200">
         <div
           v-for="cat in categories"
@@ -68,12 +49,31 @@ const selectCategory = (cat) => {
   </div>
 </template>
 
+<script setup>
+import { ref } from 'vue'
+const emit = defineEmits(['select-category'])
+const categories = [
+  { name: 'Main courses', icon: 'fa-solid fa-burger' },
+  { name: 'Side dishes', icon: 'fa-solid fa-bowl-food' },
+  { name: 'Drinks', icon: 'fa-solid fa-mug-saucer' },
+  { name: 'Other', icon: 'fa-solid fa-basket-shopping' },
+]
+const activeCategory = ref('Main courses')
+const showMobileMenu = ref(false)
+const selectCategory = (cat) => {
+  activeCategory.value = cat.name
+  emit('select-category', cat.name)
+  showMobileMenu.value = false
+}
+</script>
+
+
 <style scoped>
 .hide-scrollbar {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 .hide-scrollbar::-webkit-scrollbar {
-  display: none;  /* Chrome, Safari and Opera */
+  display: none;
 }
 </style>

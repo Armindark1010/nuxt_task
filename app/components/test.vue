@@ -15,7 +15,6 @@ import { ref, watch, onMounted } from 'vue'
 const fileInput = ref(null)
 const previewUrl = ref('')
 
-// وقتی فایل انتخاب شد
 const handleFileChange = (event) => {
   const file = event.target.files[0]
   if (!file) return

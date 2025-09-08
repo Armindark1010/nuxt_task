@@ -1,12 +1,12 @@
 <template>
   <div class="px-6 py-8 max-w-7xl mx-auto">
-    <!-- هدر -->
+    <!-- Header -->
     <div class="flex justify-between items-center mb-10">
-      <h1 class="text-3xl font-light text-gray-800">داشبورد</h1>
+      <h1 class="text-3xl font-light text-gray-800">Dashboard</h1>
       <div class="relative">
-        <input 
-          type="text" 
-          placeholder="جستجو..." 
+        <input
+          type="text"
+          placeholder="Search..."
           class="w-64 py-2 px-4 pl-10 bg-gray-50 rounded-full border border-gray-200 focus:outline-none focus:ring-2 focus:ring-red-300 focus:border-transparent transition-all"
         >
         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 absolute left-3 top-2.5 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -15,18 +15,18 @@
       </div>
     </div>
 
-    <!-- کارت‌های آماری -->
+    <!-- Stats Cards -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
       <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 transition-all duration-300 hover:shadow-md">
         <div class="flex items-center justify-between">
           <div>
-            <p class="text-gray-500 text-sm">سفارشات امروز</p>
+            <p class="text-gray-500 text-sm">Today's Orders</p>
             <p class="text-2xl font-bold text-gray-800 mt-1">142</p>
             <p class="text-green-500 text-xs mt-2 flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
               </svg>
-              12% افزایش
+              12% Increase
             </p>
           </div>
           <div class="p-3 bg-red-50 rounded-full">
@@ -36,17 +36,17 @@
           </div>
         </div>
       </div>
-      
+
       <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 transition-all duration-300 hover:shadow-md">
         <div class="flex items-center justify-between">
           <div>
-            <p class="text-gray-500 text-sm">درآمد امروز</p>
+            <p class="text-gray-500 text-sm">Today's Revenue</p>
             <p class="text-2xl font-bold text-gray-800 mt-1">$2,456</p>
             <p class="text-green-500 text-xs mt-2 flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
               </svg>
-              8% افزایش
+              8% Increase
             </p>
           </div>
           <div class="p-3 bg-green-50 rounded-full">
@@ -56,17 +56,17 @@
           </div>
         </div>
       </div>
-      
+
       <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 transition-all duration-300 hover:shadow-md">
         <div class="flex items-center justify-between">
           <div>
-            <p class="text-gray-500 text-sm">مشتریان جدید</p>
+            <p class="text-gray-500 text-sm">New Customers</p>
             <p class="text-2xl font-bold text-gray-800 mt-1">24</p>
             <p class="text-red-500 text-xs mt-2 flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
-              3% کاهش
+              3% Decrease
             </p>
           </div>
           <div class="p-3 bg-blue-50 rounded-full">
@@ -76,17 +76,17 @@
           </div>
         </div>
       </div>
-      
+
       <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 transition-all duration-300 hover:shadow-md">
         <div class="flex items-center justify-between">
           <div>
-            <p class="text-gray-500 text-sm">تکمیل شده</p>
+            <p class="text-gray-500 text-sm">Completed</p>
             <p class="text-2xl font-bold text-gray-800 mt-1">98%</p>
             <p class="text-green-500 text-xs mt-2 flex items-center">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
               </svg>
-              2% افزایش
+              2% Increase
             </p>
           </div>
           <div class="p-3 bg-yellow-50 rounded-full">
@@ -98,51 +98,51 @@
       </div>
     </div>
 
-    <!-- نمودار و فعالیت‌های اخیر -->
+    <!-- Chart & Recent Activities -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
       <div class="lg:col-span-2 bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
         <div class="flex justify-between items-center mb-6">
-          <h3 class="text-lg font-medium text-gray-800">نمودار فروش هفتگی</h3>
+          <h3 class="text-lg font-medium text-gray-800">Weekly Sales Chart</h3>
           <div class="flex space-x-2">
-            <button class="text-xs px-3 py-1 bg-red-50 text-red-500 rounded-full">هفته</button>
-            <button class="text-xs px-3 py-1 text-gray-500 hover:bg-gray-100 rounded-full">ماه</button>
-            <button class="text-xs px-3 py-1 text-gray-500 hover:bg-gray-100 rounded-full">سال</button>
+            <button class="text-xs px-3 py-1 bg-red-50 text-red-500 rounded-full">Week</button>
+            <button class="text-xs px-3 py-1 text-gray-500 hover:bg-gray-100 rounded-full">Month</button>
+            <button class="text-xs px-3 py-1 text-gray-500 hover:bg-gray-100 rounded-full">Year</button>
           </div>
         </div>
         <div class="h-64 flex items-end justify-between">
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-400 rounded-t-lg" style="height: 60%"></div>
-            <span class="mt-2 text-xs text-gray-500">شنبه</span>
+            <span class="mt-2 text-xs text-gray-500">Saturday</span>
           </div>
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-400 rounded-t-lg" style="height: 80%"></div>
-            <span class="mt-2 text-xs text-gray-500">یکشنبه</span>
+            <span class="mt-2 text-xs text-gray-500">Sunday</span>
           </div>
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-400 rounded-t-lg" style="height: 45%"></div>
-            <span class="mt-2 text-xs text-gray-500">دوشنبه</span>
+            <span class="mt-2 text-xs text-gray-500">Monday</span>
           </div>
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-400 rounded-t-lg" style="height: 70%"></div>
-            <span class="mt-2 text-xs text-gray-500">سه‌شنبه</span>
+            <span class="mt-2 text-xs text-gray-500">Tuesday</span>
           </div>
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-400 rounded-t-lg" style="height: 90%"></div>
-            <span class="mt-2 text-xs text-gray-500">چهارشنبه</span>
+            <span class="mt-2 text-xs text-gray-500">Wednesday</span>
           </div>
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-400 rounded-t-lg" style="height: 75%"></div>
-            <span class="mt-2 text-xs text-gray-500">پنج‌شنبه</span>
+            <span class="mt-2 text-xs text-gray-500">Thursday</span>
           </div>
           <div class="flex flex-col items-center flex-1">
             <div class="w-3/4 bg-red-500 rounded-t-lg" style="height: 85%"></div>
-            <span class="mt-2 text-xs text-gray-500">جمعه</span>
+            <span class="mt-2 text-xs text-gray-500">Friday</span>
           </div>
         </div>
       </div>
-      
+
       <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
-        <h3 class="text-lg font-medium text-gray-800 mb-6">فعالیت‌های اخیر</h3>
+        <h3 class="text-lg font-medium text-gray-800 mb-6">Recent Activities</h3>
         <div class="space-y-5">
           <div class="flex items-start">
             <div class="flex-shrink-0 mt-1">
@@ -153,11 +153,11 @@
               </div>
             </div>
             <div class="mr-3">
-              <p class="text-sm font-medium text-gray-800">سفارش #1234 تکمیل شد</p>
-              <p class="text-xs text-gray-400 mt-1">10 دقیقه پیش</p>
+              <p class="text-sm font-medium text-gray-800">Order #1234 completed</p>
+              <p class="text-xs text-gray-400 mt-1">10 minutes ago</p>
             </div>
           </div>
-          
+
           <div class="flex items-start">
             <div class="flex-shrink-0 mt-1">
               <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center">
@@ -167,11 +167,11 @@
               </div>
             </div>
             <div class="mr-3">
-              <p class="text-sm font-medium text-gray-800">محصول جدید اضافه شد</p>
-              <p class="text-xs text-gray-400 mt-1">1 ساعت پیش</p>
+              <p class="text-sm font-medium text-gray-800">New product added</p>
+              <p class="text-xs text-gray-400 mt-1">1 hour ago</p>
             </div>
           </div>
-          
+
           <div class="flex items-start">
             <div class="flex-shrink-0 mt-1">
               <div class="w-8 h-8 rounded-full bg-yellow-100 flex items-center justify-center">
@@ -181,8 +181,8 @@
               </div>
             </div>
             <div class="mr-3">
-              <p class="text-sm font-medium text-gray-800">موجودی محصول کم است</p>
-              <p class="text-xs text-gray-400 mt-1">2 ساعت پیش</p>
+              <p class="text-sm font-medium text-gray-800">Product stock is low</p>
+              <p class="text-xs text-gray-400 mt-1">2 hours ago</p>
             </div>
           </div>
         </div>
@@ -190,3 +190,9 @@
     </div>
   </div>
 </template>
+
+<script setup>
+useHead({
+  title: 'Dashboard'
+})
+</script>

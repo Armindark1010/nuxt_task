@@ -28,7 +28,7 @@
                 <div class="bg-green-400 absolute -top-1 -right-1 h-4 w-4 rounded-full">
 
                 </div>
-                <img src="" class="h-12 w-12 rounded-full bg-red-500" alt="">
+                <img src="/profile.jpg" class="h-12 w-12 rounded-full bg-red-500" alt="">
             </div>
             <div>Annalise Wallis</div>
             <div><i class="fa-solid fa-ellipsis-vertical"></i></div>

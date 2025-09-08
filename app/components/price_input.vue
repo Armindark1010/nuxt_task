@@ -11,6 +11,8 @@
 :disabled="disabled"
       @input="$emit('update:modelValue', $event.target.value)"
         class="w-full px-4 py-1 outline-none text-xl"
+        :class="{ 'cursor-not-allowed': disabled }"
+
       />
     </div>
   </div>

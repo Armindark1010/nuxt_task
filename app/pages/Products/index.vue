@@ -19,7 +19,7 @@
   <Add_product @click="handleAddProduct" />
 </div>
 
-    <LayoutProducts_slider
+    <LayoutProductsSlider
       :card="selectedProduct"
       v-model:showSettings="showSlider"
       :type="type"
@@ -33,6 +33,9 @@
 import { ref, computed, onMounted } from 'vue'
 import { useProducts } from '~/composables/useProducts'
 
+useHead({
+  title:'products'
+})
 const { products, loadProducts } = useProducts()
 
 const selectedCategory = ref('Main courses')
